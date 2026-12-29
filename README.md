@@ -71,7 +71,7 @@ This repository is dedicated to **official APK releases, changelogs, and feedbac
 
 ### Download & Installation
 
-1. Go to the [**Latest Release**](https://github.com/imbropeppe/SilentNet/releases/latest) page and download `SilentNet-v1.1.0.apk`.
+1. Go to the [**Latest Release**](https://github.com/imbropeppe/SilentNet/releases/latest) page and download `SilentNet-v1.1.1.apk`.
 2. Open the APK on your Android device (**Android 11 / API 30 or newer**). If prompted, enable *Install unknown apps* for your browser or file manager.
 3. Launch SilentNet and authorize the **local on-device VPN** when requested.
 
@@ -127,7 +127,7 @@ Questa repository è dedicata alla **distribuzione ufficiale dell'APK, ai change
 
 ### Download e installazione
 
-1. Vai nella pagina dell'[**ultima Release**](https://github.com/imbropeppe/SilentNet/releases/latest) e scarica `SilentNet-v1.1.0.apk`.
+1. Vai nella pagina dell'[**ultima Release**](https://github.com/imbropeppe/SilentNet/releases/latest) e scarica `SilentNet-v1.1.1.apk`.
 2. Apri il file APK sul tuo smartphone (**Android 11 / API 30 o successivo**). Se richiesto, consenti l'installazione da sorgenti sconosciute per il browser o il file manager.
 3. Avvia SilentNet e autorizza la **VPN locale sul dispositivo** quando richiesto.
 

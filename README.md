@@ -49,7 +49,7 @@ Sometimes you don't want Airplane Mode: you still need Google Maps, Spotify, you
 - **Modular Bento Home:** Reorder or hide Home modules, pin up to **8 Quick Access** apps, launch instant timers (`15m`, `30m`, `1h`, or *Until* a set time), take a **5-minute Snooze** break, and use **Hold to Eject** to prevent accidental taps.
 - **Automatic Routines:** Schedule recurring time windows (including **overnight routines** crossing midnight) with exact alarms, ready-made presets (*Quiet night*, *Off work*, *Study focus*), and **network filters** (*Always*, *Wi-Fi only*, or *Mobile 4G/5G only*).
 - **Home Screen Widgets & Quick Tile:** 4×2, 2×2 Compact, and 1×1 Routine widgets, Android Quick Settings tile, and launcher shortcuts.
-- **Silence Stats & Focus Ranks:** Track daily offline time, keep your streak alive (`5+ min/day`), climb 6 ranks (*Signal → Zenith*), inspect your 7-day activity and top silenced apps, and export shareable stats cards.
+- **Silence Stats & Focus Ranks:** Track daily offline time, keep your streak alive (`5+ min/day`) with customizable reminder times, climb 6 ranks (*Signal → Zenith*), inspect your 7-day activity and top silenced apps, and export shareable stats cards.
 - **Personalization & Security:** Light & OLED Dark themes, 7 calibrated accent colors, **Pixel** or **Original** app icon styles, 3 pause control styles (*Classic*, *Rocker*, *LED Matrix*), **biometric/fingerprint lock**, 4/4 System Health check, and **local backup & restore**.
 - **7 Built-in Languages:** English, Italiano, Deutsch, Español, Français, Nederlands, Português.
 
@@ -71,7 +71,7 @@ This repository is dedicated to **official APK releases, changelogs, and feedbac
 
 ### Download & Installation
 
-1. Go to the [**Latest Release**](https://github.com/imbropeppe/SilentNet/releases/latest) page and download `SilentNet-v1.0.0.apk`.
+1. Go to the [**Latest Release**](https://github.com/imbropeppe/SilentNet/releases/latest) page and download `SilentNet-v1.1.0.apk`.
 2. Open the APK on your Android device (**Android 11 / API 30 or newer**). If prompted, enable *Install unknown apps* for your browser or file manager.
 3. Launch SilentNet and authorize the **local on-device VPN** when requested.
 
@@ -109,7 +109,7 @@ Non sempre serve la modalità aereo: spesso vuoi continuare a usare Google Maps,
 - **Home modulare Bento:** Riordina o nascondi i blocchi della Home, fissa fino a **8 app in Accesso rapido**, avvia un timer veloce (`15m`, `30m`, `1h` o *Fino a* un orario), usa la **Pausa di 5 minuti (Snooze)** e il controllo **Tieni per liberare** contro i tocchi accidentali.
 - **Routines automatiche:** Programma fasce ricorrenti (incluse le **routines notturne** a cavallo della mezzanotte) con allarmi precisi al minuto, modelli pronti (*Notte serena*, *Stacca dal lavoro*, *Focus studio*) e **filtri di rete** (*Sempre*, *Solo Wi-Fi* o *Solo Dati 4G/5G*).
 - **Widget Home & Quick Tile:** Widget 4×2, 2×2 Compatto e 1×1 per le Routines, tile nei Quick Settings di Android e scorciatoie rapide.
-- **Statistiche e livelli:** Monitora il tempo in silenzio, mantieni la tua streak (`5+ min/giorno`), sblocca 6 livelli (*Segnale → Zenith*), consulta il grafico degli ultimi 7 giorni, le top app silenziate e condividi la scheda statistiche.
+- **Statistiche e livelli:** Monitora il tempo in silenzio, mantieni la tua streak (`5+ min/giorno`) con promemoria a orario personalizzabile, sblocca 6 livelli (*Segnale → Zenith*), consulta il grafico degli ultimi 7 giorni, le top app silenziate e condividi la scheda statistiche.
 - **Personalizzazione e sicurezza:** Tema Chiaro e Scuro OLED, 7 colori principali, stile icone **Pixel** o **Originali**, 3 stili del bottone pausa (*Classico*, *Basculante*, *LED Matrix*), **blocco biometrico con impronta**, controllo Salute Sistema 4/4 e **backup/ripristino locale**.
 - **7 lingue integrate:** Italiano, English, Deutsch, Español, Français, Nederlands, Português.
 
@@ -127,7 +127,7 @@ Questa repository è dedicata alla **distribuzione ufficiale dell'APK, ai change
 
 ### Download e installazione
 
-1. Vai nella pagina dell'[**ultima Release**](https://github.com/imbropeppe/SilentNet/releases/latest) e scarica `SilentNet-v1.0.0.apk`.
+1. Vai nella pagina dell'[**ultima Release**](https://github.com/imbropeppe/SilentNet/releases/latest) e scarica `SilentNet-v1.1.0.apk`.
 2. Apri il file APK sul tuo smartphone (**Android 11 / API 30 o successivo**). Se richiesto, consenti l'installazione da sorgenti sconosciute per il browser o il file manager.
 3. Avvia SilentNet e autorizza la **VPN locale sul dispositivo** quando richiesto.
 
